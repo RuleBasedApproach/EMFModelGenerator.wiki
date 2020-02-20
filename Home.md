@@ -1,6 +1,9 @@
 Welcome to the EMFModelGenerator wiki!
 
-to install the evaluation artifacts: https://github.com/RuleBasedApproach/EMFModelGenerator/
+***
 
-to install the tool: coming soon.
+To download the evaluation artifacts, please use the following link: [https://github.com/RuleBasedApproach/EMFModelGenerator/](https://github.com/RuleBasedApproach/EMFModelGenerator/)
+
+
+To install the tool: Coming soon.
 
