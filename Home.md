@@ -1,7 +1,7 @@
-# # **Welcome to the EMF Model Generator wiki!**
-**<< A new release with several options coming soon >>**
+# Welcome to the EMF Model Generator wiki!
 
-(The web page is under construction)
+### **News**: A new release with several options coming soon 
+### (The web page is under construction)
 ***
 # **Installation Guide**
 1. Please install the Eclipse Modeling Tool.
