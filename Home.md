@@ -1,9 +1,25 @@
-Welcome to the EMFModelGenerator wiki!
+**Welcome to the EMF Model Generator wiki!**
 
 ***
+# **Installation Guide**
+1. Please install the Eclipse Modeling Tool.
+2. Install Henshin. To install Henshin, open Eclipse, go to Help -> Install New Software and insert the  following update site URLs: http://download.eclipse.org/modeling/emft/henshin/updates/release
+3. Use our update site below to install our EMF Model Generator using the update manager in Eclipse (i.e., help->install new software):
 
+
+# **Use Guide**
+It consists of two phases:
+
+1. **Generating the model transformation system (MTS)** containing the generation grammars (Henshin rules and units) for a given meta-model (domain). For a given meta-model (domain), the MTS has to be generated only once. To generate MTS, _open  Eclipse, go to File -> New -> Other -> EMF Model Repair/Generation-> Derive EMF Generation (MTS)_. Then, select the meta-model from the registry. The output is an Eclipse plug-in containing the corresponding model transformation system. 
+
+2. **Generate a valid EMF model**: First, run the generated Eclipse plug-in, which contains the corresponding MTS, e.g., by starting a new Eclipse instance via right-mouse-click on it and selecting Run As -> Eclipse application. After that, you are able to use the tool to generate a valid EMF model. For now,  do a right-mouse-click on an element of the instance model (opened by the EMF editor), and then you will get several generation options such as generate randomly or by node type. The instance model may consist of one node of type root.
+
+
+
+
+# **Evaluation Artifacts**
 To download the evaluation artifacts, please use the following link: [https://github.com/RuleBasedApproach/EMFModelGenerator/](https://github.com/RuleBasedApproach/EMFModelGenerator/)
 
 
-To install the tool: Coming soon.
+
 
