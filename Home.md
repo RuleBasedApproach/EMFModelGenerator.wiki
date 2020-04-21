@@ -4,7 +4,7 @@
 # **Installation Guide**
 1. Please install the Eclipse Modeling Tool.
 2. Install Henshin. To install Henshin, open Eclipse, go to Help -> Install New Software and insert the  following update site URLs: http://download.eclipse.org/modeling/emft/henshin/updates/release
-3. Use our update site below to install our EMF Model Generator using the update manager in Eclipse (i.e., help->install new software): https://github.com/RuleBasedApproach/EMFModelGenerator/tree/master/Release
+3. Use our update site below to install our EMF Model Generator using the update manager in Eclipse (i.e., help->install new software): https://www.mathematik.uni-marburg.de/~nassarn/EMFModelGenerator/Release/
 
 
 # **Use Guide**
