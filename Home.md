@@ -2,6 +2,10 @@
 
 ### **News**: A new release with several options coming soon 
 ### (The web page is under construction)
+
+- On 24 April 2020: a new release (v 0.0.3)
+
+- On 12 April 2020: a new release (v 0.0.2)
 ***
 # **Installation Guide**
 1. Please install the Eclipse Modeling Tool.
